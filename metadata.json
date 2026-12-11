@@ -1,0 +1,8 @@
+{
+  "name": "BioHerd Livestock Care",
+  "description": "Smart livestock health tracking, vaccination scheduling, veterinary booking, and farm finance management platform for Bangladesh farmers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

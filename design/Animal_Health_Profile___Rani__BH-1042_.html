@@ -1,0 +1,372 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animal Health Profile — Rani (BH-1042) — BioHerd Livestock Care</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a0a550a2084898e7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#176B45',
+        'fresh-green': '#39A96B',
+        'light-green': '#E7F5EC',
+        'dark-charcoal': '#25352D',
+        'success': '#176B45',
+        'on-success': '#FFFFFF',
+        'success-container': '#E7F5EC',
+        'on-success-container': '#0F4A2F',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#176B45',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E7F5EC',
+        'light-on-primary-container': '#0F4A2F',
+        'light-secondary': '#39A96B',
+        'light-on-secondary': '#00210F',
+        'light-secondary-container': '#D1F2DF',
+        'light-on-secondary-container': '#0A4224',
+        'light-tertiary': '#1E5F74',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E0F2F7',
+        'light-on-tertiary-container': '#0E3847',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF7',
+        'light-on-background': '#25352D',
+        'light-surface': '#F7FAF7',
+        'light-surface-dim': '#E2EAE4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F6F2',
+        'light-surface-container': '#E9F0EB',
+        'light-surface-container-high': '#E0E8E2',
+        'light-surface-container-highest': '#D6E0D9',
+        'light-on-surface': '#25352D',
+        'light-surface-variant': '#E7F5EC',
+        'light-on-surface-variant': '#46574E',
+        'light-outline': '#6E7F75',
+        'light-outline-variant': '#CBD6CE',
+        'light-inverse-surface': '#25352D',
+        'light-inverse-on-surface': '#F1F6F2',
+        'light-inverse-primary': '#88D7A8',
+        'dark-primary': '#88D7A8',
+        'dark-on-primary': '#003921',
+        'dark-primary-container': '#176B45',
+        'dark-on-primary-container': '#E7F5EC',
+        'dark-secondary': '#6FDC98',
+        'dark-on-secondary': '#00391D',
+        'dark-secondary-container': '#1E6F43',
+        'dark-on-secondary-container': '#D1F2DF',
+        'dark-tertiary': '#8CCDE3',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#1E5F74',
+        'dark-on-tertiary-container': '#E0F2F7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101613',
+        'dark-on-background': '#E4ECE7',
+        'dark-surface': '#101613',
+        'dark-surface-dim': '#0C110E',
+        'dark-surface-bright': '#26302B',
+        'dark-surface-container-lowest': '#0B100D',
+        'dark-surface-container-low': '#161D19',
+        'dark-surface-container': '#1B241F',
+        'dark-surface-container-high': '#232E28',
+        'dark-surface-container-highest': '#2C3831',
+        'dark-on-surface': '#E4ECE7',
+        'dark-surface-variant': '#2C3A32',
+        'dark-on-surface-variant': '#B9C7BE',
+        'dark-outline': '#84948A',
+        'dark-outline-variant': '#35443B',
+        'dark-inverse-surface': '#E4ECE7',
+        'dark-inverse-on-surface': '#1C2420',
+        'dark-inverse-primary': '#176B45',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex">
+
+  <!-- Left Sidebar Navigation (Identical Shell) -->
+  <aside class="hidden lg:flex lg:w-64 lg:shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen flex-col justify-between p-4">
+    <div class="flex flex-col gap-6">
+      <a href="../landing-page/LandingPage.html" class="flex items-center gap-3 px-2 py-1">
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined" aria-hidden="true">eco</span>
+        </div>
+        <div>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block leading-tight">BioHerd</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary block leading-tight">Livestock Care</span>
+        </div>
+      </a>
+
+      <nav aria-label="Sidebar navigation" class="flex flex-col gap-1">
+        <a href="../farmer-dashboard/FarmerDashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+        </a>
+        <a href="../livestock-management/MyLivestock.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">pets</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">My Livestock</span>
+        </a>
+        <a href="#add-livestock" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">add_circle</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Add Livestock</span>
+        </a>
+        <a href="../veterinary-care/VeterinaryCare.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">medical_services</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Veterinary Care</span>
+        </a>
+        <a href="AnimalHealthProfile.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-md bg-light-primary-container text-light-on-primary-container">
+          <span class="material-symbols-outlined" aria-hidden="true">clinical_notes</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Health Records</span>
+        </a>
+        <a href="#vaccination-calendar" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">vaccines</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Vaccination Calendar</span>
+        </a>
+        <a href="#feeding-guide" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">nutrition</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Feeding Guide</span>
+        </a>
+        <a href="#farm-finance" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">account_balance_wallet</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Farm Finance</span>
+        </a>
+        <a href="#reports" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">bar_chart</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Reports</span>
+        </a>
+        <a href="#settings" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-4 border-t border-light-outline-variant">
+      <a href="../landing-page/LandingPage.html" class="flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-error-container hover:text-light-on-error-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined" aria-hidden="true">logout</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Workspace -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- Contextual Detail Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 sm:px-6 py-4 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="../livestock-management/MyLivestock.html" aria-label="Back to My Livestock" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="min-w-0">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-sm sm:text-headline-md text-light-on-surface truncate">Rani · Health Profile</h1>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant truncate">BH-1042 · Holstein Friesian</p>
+        </div>
+      </div>
+
+      <a href="../veterinary-care/VeterinaryCare.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-2 px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-forest-green/90 transition-colors duration-state-change shadow-sm">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">calendar_add_on</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Book Vet Visit</span>
+      </a>
+    </header>
+
+    <main class="p-6 flex flex-col gap-6">
+      <!-- Animal Overview Card -->
+      <section class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+        <div class="md:col-span-4">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBco1uKmrCorveTeDN0InHhZCto-4hEBFy-kVmQb8ohUR2sKkge_j9fWyvkoaE2DrzABL-AgAZOCKmbTls9UGbs8FbUW3obKwPFmrdX_ppvxb435OXhvDkxU1hVAI6QEpDrfE3glCBIcxzpPu2diMfpp2CThIV89OMhXIPC3LQ9piyprhzJQwpQAvZWVvdPkF4I73Cv4oVUURYMQ24WEzzauAFsj_NT_bh81aI0RJGcSyM" alt="Rani — Holstein Friesian Dairy Cow" class="w-full h-56 object-cover rounded-md border border-light-outline-variant" data-stitch-original-src="0dbad537b79eb132===../../images/cow_rani.jpg">
+        </div>
+        <div class="md:col-span-8 flex flex-col gap-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Rani</h2>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Tag ID: BH-1042 · Shed A, Stall 04</p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-md">
+              <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+              Healthy
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-light-outline-variant">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Breed</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Holstein Friesian</span>
+            </div>
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Age &amp; Gender</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">3 yrs 4 mos · Female</span>
+            </div>
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Body Weight</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">410 kg</span>
+            </div>
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Avg. Milk Yield</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary tabular-nums">18.5 L/day</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Upcoming Health Reminders -->
+      <section class="bg-warning-container/60 border border-light-outline-variant rounded-lg p-5 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined" aria-hidden="true">notifications_active</span>
+          </div>
+          <div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Upcoming Health Reminder: FMD Booster Vaccination</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Scheduled for 14 Dec 2026 (in 3 days) · Assigned to Dr. Tariqur Rahman</p>
+          </div>
+        </div>
+        <span class="inline-flex items-center px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-md">Due Soon</span>
+      </section>
+
+      <!-- Vaccination & Treatment History -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Vaccination History Table -->
+        <article class="lg:col-span-7 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Vaccination History</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Vaccine</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Date Given</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Next Due</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Status</span></th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">FMD (Foot &amp; Mouth)</span></td>
+                  <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">14 Jun 2026</span></td>
+                  <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">14 Dec 2026</span></td>
+                  <td class="px-4 py-3"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-md">Due Soon</span></td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Anthrax Vaccine</span></td>
+                  <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">02 Apr 2026</span></td>
+                  <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">02 Apr 2027</span></td>
+                  <td class="px-4 py-3"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md">Completed</span></td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Black Quarter (BQ)</span></td>
+                  <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">18 Jan 2026</span></td>
+                  <td class="px-4 py-3"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">18 Jan 2027</span></td>
+                  <td class="px-4 py-3"><span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md">Completed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- Treatment History & Medical Notes -->
+        <article class="lg:col-span-5 bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col gap-5">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Medical Notes &amp; Consultations</h3>
+
+          <div class="flex flex-col gap-4">
+            <div class="p-4 rounded-md bg-light-surface-container-low flex flex-col gap-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Routine Lactation Checkup</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">22 Nov 2026</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                Consulted Dr. Tariqur Rahman · Normal body temperature (101.4°F). Recommended 60g daily mineral mixture supplement to sustain 18.5 L/day yield.
+              </p>
+            </div>
+
+            <div class="p-4 rounded-md bg-light-surface-container-low flex flex-col gap-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Deworming Treatment</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">05 Sep 2026</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                Consulted Dr. Nusrat Jahan · Administered oral albendazole bolus. Follow-up fecal check clear.
+              </p>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+
+
+</body></html>

@@ -1,0 +1,466 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BioHerd Livestock Care — Smarter Farming. Healthier Livestock. Better Future.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a0a550a2084898e7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-green': '#176B45',
+        'fresh-green': '#39A96B',
+        'light-green': '#E7F5EC',
+        'dark-charcoal': '#25352D',
+        'success': '#176B45',
+        'on-success': '#FFFFFF',
+        'success-container': '#E7F5EC',
+        'on-success-container': '#0F4A2F',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#176B45',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E7F5EC',
+        'light-on-primary-container': '#0F4A2F',
+        'light-secondary': '#39A96B',
+        'light-on-secondary': '#00210F',
+        'light-secondary-container': '#D1F2DF',
+        'light-on-secondary-container': '#0A4224',
+        'light-tertiary': '#1E5F74',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E0F2F7',
+        'light-on-tertiary-container': '#0E3847',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF7',
+        'light-on-background': '#25352D',
+        'light-surface': '#F7FAF7',
+        'light-surface-dim': '#E2EAE4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F6F2',
+        'light-surface-container': '#E9F0EB',
+        'light-surface-container-high': '#E0E8E2',
+        'light-surface-container-highest': '#D6E0D9',
+        'light-on-surface': '#25352D',
+        'light-surface-variant': '#E7F5EC',
+        'light-on-surface-variant': '#46574E',
+        'light-outline': '#6E7F75',
+        'light-outline-variant': '#CBD6CE',
+        'light-inverse-surface': '#25352D',
+        'light-inverse-on-surface': '#F1F6F2',
+        'light-inverse-primary': '#88D7A8',
+        'dark-primary': '#88D7A8',
+        'dark-on-primary': '#003921',
+        'dark-primary-container': '#176B45',
+        'dark-on-primary-container': '#E7F5EC',
+        'dark-secondary': '#6FDC98',
+        'dark-on-secondary': '#00391D',
+        'dark-secondary-container': '#1E6F43',
+        'dark-on-secondary-container': '#D1F2DF',
+        'dark-tertiary': '#8CCDE3',
+        'dark-on-tertiary': '#003544',
+        'dark-tertiary-container': '#1E5F74',
+        'dark-on-tertiary-container': '#E0F2F7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101613',
+        'dark-on-background': '#E4ECE7',
+        'dark-surface': '#101613',
+        'dark-surface-dim': '#0C110E',
+        'dark-surface-bright': '#26302B',
+        'dark-surface-container-lowest': '#0B100D',
+        'dark-surface-container-low': '#161D19',
+        'dark-surface-container': '#1B241F',
+        'dark-surface-container-high': '#232E28',
+        'dark-surface-container-highest': '#2C3831',
+        'dark-on-surface': '#E4ECE7',
+        'dark-surface-variant': '#2C3A32',
+        'dark-on-surface-variant': '#B9C7BE',
+        'dark-outline': '#84948A',
+        'dark-outline-variant': '#35443B',
+        'dark-inverse-surface': '#E4ECE7',
+        'dark-inverse-on-surface': '#1C2420',
+        'dark-inverse-primary': '#176B45',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest/95 border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-6 h-18 py-4 flex items-center justify-between gap-6">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined" aria-hidden="true">eco</span>
+        </div>
+        <div>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block leading-tight">BioHerd</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary block leading-tight">Livestock Care</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+        <a href="#home" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Home</a>
+        <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About</a>
+        <a href="#services" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Services</a>
+        <a href="#features" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Features</a>
+        <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="../farmer-dashboard/FarmerDashboard.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="shrink-0 inline-flex items-center justify-center px-3 py-2 sm:px-4 rounded-md text-light-primary hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Log In</span>
+        </a>
+        <a href="../farmer-dashboard/FarmerDashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-forest-green/90 transition-colors duration-state-change shadow-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign Up</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section id="home" class="py-section-lg bg-light-surface">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <div class="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Built for Bangladesh Dairy &amp; Livestock Farms</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Smart Livestock Management Starts Here.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            BioHerd helps farmers across Bangladesh track individual animal health, never miss a vaccination, connect with verified veterinarians, and monitor daily milk yield and farm profitability in one simple platform.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="../farmer-dashboard/FarmerDashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-forest-green/90 transition-colors duration-state-change shadow-sm">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Get Started</span>
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#features" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Features</span>
+            </a>
+          </div>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Smarter Farming. Healthier Livestock. Better Future.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXMxkLu7P2NCJ3PDpyB_04bPsYuJ5hnPKYvw-6jVODCU4rOV5HJshzJ3o-ASFgTZOc6sb9HWk9_Yf8onBxrEnXrm7a2u_zZZcVTsGPIPduFeMD30fuWiaCpxO-cP4DKTisYJCLGkmpSZrewb6MDz1_JNQ9S86Z3V8BYwAJT70QJE04hWU9unH6M69yEwUWnfQoP1n2ZISSjgvBQgwNxL47AiX9tW1H_yJq3IzN1FeFQ-O_kl6gN0CARTk9TNI" alt="Bangladeshi dairy farmer standing beside healthy Holstein Friesian cattle on a green farm" class="w-full h-96 object-cover" data-stitch-original-src="6ce8e48263b1afe6===../../images/hero_farmer_cattle.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="about" class="py-12 bg-light-surface-container-lowest border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="display-md" class="font-display text-display-md text-light-primary tabular-nums">12,400+</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Registered Bangladeshi farms</span>
+        </div>
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="display-md" class="font-display text-display-md text-light-primary tabular-nums">85,200+</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cattle, goats &amp; buffaloes tracked</span>
+        </div>
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="display-md" class="font-display text-display-md text-light-primary tabular-nums">420+</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Verified veterinary doctors</span>
+        </div>
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="display-md" class="font-display text-display-md text-light-primary tabular-nums">98.4%</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">On-time vaccination completion</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Features Section -->
+    <section id="features" class="py-section-lg bg-light-surface">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-2xl mb-12 flex flex-col gap-3">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            Everything you need to run a healthy, profitable farm
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            Designed for both smallholder family farms and commercial dairy operations across all 64 districts.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+            <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">badge</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Digital Herd Profiles</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Assign unique IDs to every cow, goat, sheep, or buffalo with breed, weight, and daily milk yield logs.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+            <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">vaccines</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Vaccination Calendar</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Automated reminders for FMD, Anthrax, Black Quarter, and PPR doses so your herd stays protected year-round.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+            <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">nutrition</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Smart Feeding Guide</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Balanced daily ration recommendations by species, age, and lactation stage to boost milk output and weight gain.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col gap-4">
+            <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">account_balance_wallet</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Farm Finance Ledger</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Track milk sales, cattle sales, feed costs, and veterinary bills in BDT (৳) with clear monthly profit reports.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How BioHerd Works Section -->
+    <section class="py-section-lg bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-2xl mb-12 flex flex-col gap-3">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            How BioHerd Works
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            Start managing your farm digitally in three straightforward steps.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 flex flex-col gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Step 1</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Register Your Herd</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Add your cattle, goats, or buffaloes in minutes with tag IDs, breed details, and baseline weights.
+            </p>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 flex flex-col gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Step 2</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Log Health &amp; Daily Yield</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Record morning and evening milk production, follow vaccination reminders, and spot early health alerts.
+            </p>
+          </div>
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 flex flex-col gap-3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Step 3</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Connect with Experts</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Book on-farm or video consultations with licensed Bangladeshi veterinarians whenever an animal needs care.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Veterinary Services Section -->
+    <section id="services" class="py-section-lg bg-light-surface">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6">
+          <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdN4DH5gczK74mSl6jmzF7Gi17YZeuwf04Af0IrGH1YeUvq02LS1xApNz1pxVknecc1fHOJnrYZvl4Wc1w4dx1l86Ngz96khg6nmHzOyqenm53QE0cxmNNflxMqkzgK8HOp4A87S8oTp0R2D59mTsjpQdwRgReeuf5-o7wlizygvxcqN_HiwpLuwUYIfhOwZlIZVazD8ey9LkhgzpxQkDz6P8ha37w1UN6dMRiySupp2Ql_m-0n9JyvvTQ4Q" alt="Licensed Bangladeshi veterinarian examining a healthy dairy cow inside a clean farm shed" class="w-full h-80 object-cover" data-stitch-original-src="fed13b76ab9a6e33===../../images/vet_service_banner.jpg">
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col gap-5">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            Trusted Veterinary Care, On-Farm or Online
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            Browse verified veterinary doctors by district and specialization, view transparent consultation fees in Taka, and share your animal&#39;s complete medical history before the appointment.
+          </p>
+          <ul class="flex flex-col gap-3">
+            <li class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Registered DVM &amp; livestock specialists across Bangladesh</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Emergency triage, artificial insemination &amp; nutrition advice</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Digital prescriptions saved directly to each animal&#39;s profile</span>
+            </li>
+          </ul>
+          <div class="pt-2">
+            <a href="../veterinary-care/VeterinaryCare.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-light-primary text-light-on-primary hover:bg-forest-green/90 transition-colors duration-state-change shadow-sm">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Find a Veterinarian</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Farmer Testimonials -->
+    <section class="py-section-lg bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-2xl mb-10 flex flex-col gap-2">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            Trusted by Farmers Across Bangladesh
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+              “Before BioHerd, we kept vaccination dates in a paper notebook and often missed boosters. Now my 32 dairy cows stay healthy and milk yield is up 14%.”
+            </p>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rafiqul Islam</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Padma Dairy Farm · Sirajganj</p>
+            </div>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+              “Booking Dr. Nusrat through BioHerd saved two of my Black Bengal goats during monsoon season. Having all treatment notes in one place is a huge relief.”
+            </p>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Salma Begum</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Green Valley Goat Farm · Bogura</p>
+            </div>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-6 shadow-sm flex flex-col justify-between gap-4">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+              “The Farm Finance ledger clearly shows how much we spend on concentrate feed versus monthly milk income. It made our commercial farm much easier to manage.”
+            </p>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Mizanur Rahman</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Karnaphuli Agro · Chattogram</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-light-inverse-surface text-light-inverse-on-surface py-12">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="md:col-span-2 flex flex-col gap-3">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-primary">BioHerd Livestock Care</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-on-surface/80 max-w-md">
+          Smarter Farming. Healthier Livestock. Better Future. Connecting farmers, veterinarians, and livestock experts across Bangladesh.
+        </p>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Contact</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface/80">House 18, Road 7, Banani, Dhaka 1213</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface/80">support@bioherd.com.bd</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface/80 tabular-nums">+880 1711-004820</span>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Connect</span>
+        <a href="#facebook" data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface/80 hover:text-light-on-primary">Facebook</a>
+        <a href="#youtube" data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface/80 hover:text-light-on-primary">YouTube</a>
+        <a href="#linkedin" data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface/80 hover:text-light-on-primary">LinkedIn</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-light-outline/30 flex flex-wrap items-center justify-between gap-4">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface/70">© 2026 BioHerd Livestock Care. All rights reserved.</span>
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-inverse-on-surface/70">English · বাংলা (Coming Soon)</span>
+    </div>
+  </footer>
+
+
+
+</body></html>

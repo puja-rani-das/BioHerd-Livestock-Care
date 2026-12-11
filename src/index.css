@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-forest-green: #176B45;
+  --color-fresh-green: #39A96B;
+  --color-light-green: #E7F5EC;
+  --color-dark-charcoal: #25352D;
+
+  --color-success: #176B45;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #E7F5EC;
+  --color-on-success-container: #0F4A2F;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --color-light-primary: #176B45;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #E7F5EC;
+  --color-light-on-primary-container: #0F4A2F;
+  --color-light-secondary: #39A96B;
+  --color-light-on-secondary: #00210F;
+  --color-light-secondary-container: #D1F2DF;
+  --color-light-on-secondary-container: #0A4224;
+  --color-light-tertiary: #1E5F74;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #E0F2F7;
+  --color-light-on-tertiary-container: #0E3847;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F7FAF7;
+  --color-light-on-background: #25352D;
+  --color-light-surface: #F7FAF7;
+  --color-light-surface-dim: #E2EAE4;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F6F2;
+  --color-light-surface-container: #E9F0EB;
+  --color-light-surface-container-high: #E0E8E2;
+  --color-light-surface-container-highest: #D6E0D9;
+  --color-light-on-surface: #25352D;
+  --color-light-surface-variant: #E7F5EC;
+  --color-light-on-surface-variant: #46574E;
+  --color-light-outline: #6E7F75;
+  --color-light-outline-variant: #CBD6CE;
+  --color-light-inverse-surface: #25352D;
+  --color-light-inverse-on-surface: #F1F6F2;
+  --color-light-inverse-primary: #88D7A8;
+
+  --color-dark-primary: #88D7A8;
+  --color-dark-on-primary: #003921;
+  --color-dark-primary-container: #176B45;
+  --color-dark-on-primary-container: #E7F5EC;
+  --color-dark-secondary: #6FDC98;
+  --color-dark-on-secondary: #00391D;
+  --color-dark-secondary-container: #1E6F43;
+  --color-dark-on-secondary-container: #D1F2DF;
+  --color-dark-tertiary: #8CCDE3;
+  --color-dark-on-tertiary: #003544;
+  --color-dark-tertiary-container: #1E5F74;
+  --color-dark-on-tertiary-container: #E0F2F7;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #101613;
+  --color-dark-on-background: #E4ECE7;
+  --color-dark-surface: #101613;
+  --color-dark-surface-dim: #0C110E;
+  --color-dark-surface-bright: #26302B;
+  --color-dark-surface-container-lowest: #0B100D;
+  --color-dark-surface-container-low: #161D19;
+  --color-dark-surface-container: #1B241F;
+  --color-dark-surface-container-high: #232E28;
+  --color-dark-surface-container-highest: #2C3831;
+  --color-dark-on-surface: #E4ECE7;
+  --color-dark-surface-variant: #2C3A32;
+  --color-dark-on-surface-variant: #B9C7BE;
+  --color-dark-outline: #84948A;
+  --color-dark-outline-variant: #35443B;
+  --color-dark-inverse-surface: #E4ECE7;
+  --color-dark-inverse-on-surface: #1C2420;
+  --color-dark-inverse-primary: #176B45;
+
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-headline: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark body {
+    background-color: var(--color-dark-surface);
+    color: var(--color-dark-on-surface);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
